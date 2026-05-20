@@ -1,0 +1,14 @@
+.env
+venv/
+.venv/
+data/
+logs/
+__pycache__/
+*.pyc
+score.json
+.pytest_cache/
+output/
+dist/
+build/
+*.egg-info/
+.env.example
